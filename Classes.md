@@ -1,0 +1,1 @@
+The Bible Classes are not required. They're just an ORM-style convenience for working with data. 
