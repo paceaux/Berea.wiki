@@ -1,14 +1,8 @@
-## Classes
+
+# Bible Request Parameter definitions for each type of method in the Bible Service. 
 
 <dl>
-<dt><a href="#BibleService">BibleService</a></dt>
-<dd></dd>
-</dl>
 
-## Typedefs
-
-<dl>
-<dt><a href="#ParsedApiRequest">ParsedApiRequest</a></dt>
 <dd></dd>
 <dt><a href="#BiblesRequestParam">BiblesRequestParam</a></dt>
 <dd></dd>
@@ -28,6 +22,8 @@
 <a name="BiblesRequestParam"></a>
 
 ## BiblesRequestParam
+used for `getBibles()`
+
 **Kind**: global typedef
 **Properties**
 
@@ -41,6 +37,8 @@
 <a name="BooksRequestParam"></a>
 
 ## BooksRequestParam
+used for `.getBooks()`
+
 **Kind**: global typedef
 **Properties**
 
@@ -53,6 +51,8 @@
 <a name="BookRequestParam"></a>
 
 ## BookRequestParam
+use for `getBook()`
+
 **Kind**: global typedef
 **Properties**
 
@@ -65,6 +65,8 @@
 <a name="ChaptersRequestParam"></a>
 
 ## ChaptersRequestParam
+use for `getChaptersFromBook()`
+
 **Kind**: global typedef
 **Properties**
 
@@ -77,6 +79,8 @@
 <a name="ChapterRequestParam"></a>
 
 ## ChapterRequestParam
+use for `getChapter()`
+
 **Kind**: global typedef
 **Properties**
 
@@ -96,6 +100,8 @@
 <a name="PassageRequestParam"></a>
 
 ## PassageRequestParam
+use for `getPassage()`
+
 **Kind**: global typedef
 **Properties**
 
@@ -115,6 +121,8 @@
 <a name="VerseRequestParam"></a>
 
 ## VerseRequestParam
+use for `getVerse()`
+
 **Kind**: global typedef
 **Properties**
 
