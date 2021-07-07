@@ -2,10 +2,6 @@ The Bible Classes are not required. They're just an ORM-style convenience for wo
 
 
 <dl>
-<dt><a href="#Entity">Entity</a></dt>
-<dd></dd>
-<dt><a href="#BibleEntity">BibleEntity</a></dt>
-<dd></dd>
 <dt><a href="#Bible">Bible</a></dt>
 <dd></dd>
 <dt><a href="#Book">Book</a></dt>
