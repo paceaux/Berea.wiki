@@ -8,9 +8,16 @@ The Bible Classes are not required. They're just an ORM-style convenience for wo
 <dd></dd>
 <dt><a href="#Bible">Bible</a></dt>
 <dd></dd>
+<dt><a href="#Book">Book</a></dt>
+<dd></dd>
+<dt><a href="#Chapter">Chapter</a></dt>
+<dd></dd>
+<dt><a href="#Verse">Verse</a></dt>
+<dd></dd>
+<dt><a href="#Passage">Passage</a></dt>
+<dd></dd>
 </dl>
 
-## Typedefs
 
 <a name="Entity"></a>
 
