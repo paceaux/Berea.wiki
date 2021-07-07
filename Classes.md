@@ -228,7 +228,7 @@ This will load the chapters property with chapters</p>
 
 <a name="BookResponse"></a>
 
-## BookResponse : [<code>BookResponse</code>](#BookResponse)
+## BookResponse : [<code>BookResponse</code>](https://github.com/paceaux/BibleApi/wiki/Response-Types#BookResponse)
 **Kind**: global typedef
 
 <a name="Chapter"></a>
@@ -327,7 +327,7 @@ This will load the content, verses, and previous/nextChapters properties</p>
 **Kind**: instance method of [<code>Chapter</code>](#Chapter)
 <a name="ChapterResponse"></a>
 
-## ChapterResponse : [<code>ChapterResponse</code>](#ChapterResponse)
+## ChapterResponse : [<code>ChapterResponse</code>](https://github.com/paceaux/BibleApi/wiki/Response-Types#ChapterResponse)
 **Kind**: global typedef
 
 
@@ -427,7 +427,7 @@ This will load the content, verses, and previous/nextChapters properties</p>
 **Kind**: instance method of [<code>Verse</code>](#Verse)
 <a name="VerseResponse"></a>
 
-## VerseResponse : [<code>VerseResponse</code>](#VerseResponse)
+## VerseResponse : [<code>VerseResponse</code>](https://github.com/paceaux/BibleApi/wiki/Response-Types#VerseResponse)
 **Kind**: global typedef
 
 
@@ -518,5 +518,5 @@ This will load the content, verses, and previous/nextChapters properties</p>
 **Kind**: instance method of [<code>Passage</code>](#Passage)
 <a name="PassageResponse"></a>
 
-## PassageResponse : [<code>PassageResponse</code>](#PassageResponse)
+## PassageResponse : [<code>PassageResponse</code>](https://github.com/paceaux/BibleApi/wiki/Response-Types#PassageResponse)
 **Kind**: global typedef
