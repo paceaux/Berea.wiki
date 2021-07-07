@@ -1,4 +1,31 @@
-## Classes: BibleService
+## Creating a new Bible Service
+You may want multiple services if you plan on using different versions of the api, or fetching text and audio. 
+
+### Basic Example
+```
+const {BibleService} = require('bibleapi');
+
+const service = new BibleService('someLongToken');
+```
+
+### Setting a Version
+As the API itself is version controlled, the library is too. This is an optional second parameter:
+
+```
+const {BibleService} = require('bibleapi');
+
+const service = new BibleService('someLongToken', 1);
+```
+
+
+### Setting the medium
+The Bible API itself offers text and audio. As you may want one over the other, this is an optional third parameter. The options are `text` or `audio`. 
+
+```
+const {BibleService} = require('bibleapi');
+
+const service = new BibleService('someLongToken', 1, 'audio');
+```
 
 <a name="BibleService"></a>
 
